@@ -58,7 +58,7 @@ Each paper has its own page in [`papers/`](papers/) with the full citation, stat
 Three years of applied research before Princeton. At ICIMOD I was a Senior Quantitative Economics Associate in Resilient Economies and Landscapes, where I analyzed climate-related migration and immobility and modeled adaptive capacity, precarity and wellbeing across four countries. Before that I was a pre-doctoral Economics Research Associate at SANDEE, working on the economics of forest restoration in Bangladesh, Nepal, Pakistan and Sri Lanka. I was a researcher at Kathmandu University on climate change and income inequality, contributed to a global systematic review on climate and nutrition for the Micronutrient Forum, and built two evidence gap maps for 3ie, on anaemia and on climate change and biodiversity. I hold a Bachelor in Economics from Kathmandu University.
 
 **Methods:** econometrics and causal inference, structural equation modeling, systematic review and evidence gap mapping, document coding protocols  
-**Secondary:** geospatial and satellite data (QGIS), which I use alongside survey data rather than as a main method
+**Secondary:** geospatial analysis in QGIS and gridded climate data (NASA POWER). Satellite imagery is a secondary interest that I am still building.
 
 **Software:** Python (API data collection) · Stata · R · QGIS · EPPI-Reviewer · LaTeX
 
