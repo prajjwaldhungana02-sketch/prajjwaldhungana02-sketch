@@ -1,6 +1,6 @@
 # Who moves, who stays, who decides: household mobility configurations and gendered adaptive capacity in South Asia
 
-**Authors:** Nitya Rao (lead author, University of East Anglia), Prajjwal Dhungana and coauthors from the Indian Institute for Human Settlements, the University of Exeter, ICIMOD and RMMRU  
+**Authors:** Nitya Rao (lead author, University of East Anglia), Prajjwal Dhungana and coauthors from institutions in South Asia and the UK  
 **Status:** Under review, *Philosophical Transactions of the Royal Society A*, theme issue (manuscript RSTA-2026-0091, submitted 30 September 2026)
 
 ## Summary
