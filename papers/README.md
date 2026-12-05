@@ -11,6 +11,5 @@
 | Nexus between Climate Change and Inequality in Nepal: Evidence from Long-Run Temperature Deviations (full-length version) | Submitted, *Journal of Public and International Affairs* | [page](climate-inequality-nepal.md) |
 | Migration and agriculture in two mountain sites in Nepal | Manuscript in revision, with ICIMOD coauthors | [page](work-in-progress.md) |
 | Responsibilities without agency: male out-migration and women's decision making | Draft manuscript, with ICIMOD and University of Exeter coauthors | [page](work-in-progress.md) |
-| Sand mining and local governance in Nepal | Policy commentary in preparation | [page](work-in-progress.md) |
 
 Full texts of papers under review are not posted here while they are with the journals. Please reach out on [LinkedIn](https://www.linkedin.com/in/pradhu99/) for a copy.

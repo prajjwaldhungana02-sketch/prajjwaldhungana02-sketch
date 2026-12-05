@@ -41,9 +41,8 @@ Each paper has its own page in [`papers/`](papers/) with the full citation, stat
 - **Dhungana, P.** [Nexus between Climate Change and Inequality in Nepal: Evidence from Long-Run Temperature Deviations](papers/climate-inequality-nepal.md). Full-length version of the 2023 paper, submitted to the *Journal of Public and International Affairs* (November 2026).
 
 **Work in progress with coauthors**
-- [Migration and agriculture in two mountain sites in Nepal](papers/work-in-progress.md#migration-and-agriculture-in-two-mountain-sites-in-nepal), with Shreeya Manandhar, Sabarnee Tuladhar and ICIMOD colleagues. Presented at the ECMN conference in the Netherlands (2026). Manuscript in revision.
+- [Migration and agriculture in two mountain sites in Nepal](papers/work-in-progress.md#migration-and-agriculture-in-two-mountain-sites-in-nepal), with Shreeya Manandhar, Sabarnee Tuladhar and ICIMOD colleagues. Manuscript in revision.
 - [Responsibilities without agency: male out-migration and women's decision making in Nepal](papers/work-in-progress.md#responsibilities-without-agency), with Simran Silpakar, Sabarnee Tuladhar and Sarah Redicker. Draft manuscript.
-- [Sand mining and local governance in Nepal](papers/work-in-progress.md#sand-mining-and-local-governance-in-nepal), with Prasanna Parajuli (first author). Policy commentary in preparation.
 
 ## ✍️ Policy writing
 
