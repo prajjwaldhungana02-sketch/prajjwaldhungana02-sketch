@@ -44,6 +44,7 @@ Each paper has its own page in [`papers/`](papers/) with the full citation, stat
 
 **Work in progress with coauthors**
 - [Migration and agriculture in two mountain sites in Nepal](papers/work-in-progress.md#migration-and-agriculture-in-two-mountain-sites-in-nepal), with Shreeya Manandhar, Sabarnee Tuladhar and ICIMOD colleagues. Manuscript in revision.
+- [Multi-sectoral interventions for climate and nutrition in South Asia: a regional systematic review and evidence gap map](papers/work-in-progress.md#multi-sectoral-interventions-for-climate-and-nutrition-in-south-asia), with Jai Das and Fatima Nazir (Aga Khan University), Cecilia Fabrizio and Lais Miachon Silva (Micronutrient Forum). Manuscript draft.
 - [Responsibilities without agency: male out-migration and women's decision making in Nepal](papers/work-in-progress.md#responsibilities-without-agency), with Simran Silpakar, Sabarnee Tuladhar and Sarah Redicker. Draft manuscript.
 
 ## ✍️ Policy writing

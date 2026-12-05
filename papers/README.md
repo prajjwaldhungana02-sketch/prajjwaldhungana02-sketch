@@ -12,6 +12,7 @@
 | Impact of Climate Change on Human Migration: Evidence from Nepal | Working paper | [page](climate-migration-nepal.md) |
 | Nexus between Climate Change and Inequality in Nepal: Evidence from Long-Run Temperature Deviations (full-length version) | Submitted, *Journal of Public and International Affairs* | [page](climate-inequality-nepal.md) |
 | Migration and agriculture in two mountain sites in Nepal | Manuscript in revision, with ICIMOD coauthors | [page](work-in-progress.md) |
+| Multi-sectoral interventions for climate and nutrition in South Asia: a regional systematic review and evidence gap map | Manuscript draft, with Aga Khan University and Micronutrient Forum coauthors | [page](work-in-progress.md) |
 | Responsibilities without agency: male out-migration and women's decision making | Draft manuscript, with ICIMOD and University of Exeter coauthors | [page](work-in-progress.md) |
 
 Full texts of papers under review are not posted here while they are with the journals. Please reach out on [LinkedIn](https://www.linkedin.com/in/pradhu99/) for a copy.
