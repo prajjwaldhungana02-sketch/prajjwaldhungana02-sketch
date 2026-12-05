@@ -32,15 +32,15 @@ Each paper has its own page in [`papers/`](papers/) with the full citation, stat
 - **Dhungana, P.** (2023). [Municipal Solid Waste Management and Climate Change: Evidence from Nepal](papers/solid-waste-climate-nepal.md). *Issues in Political Economy* 32(1). [Article](https://www.elon.edu/u/academics/business/ipe/about-the-journal/journal-issues/volume-32-issue-1/volume-32-issue-1-paper-3/)
 
 **Under review**
+- **Dhungana, P.** [Nexus between Climate Change and Inequality in Nepal: Evidence from Long-Run Temperature Deviations](papers/climate-inequality-nepal.md). *Journal of Public and International Affairs*, Princeton SPIA. Full-length version of the 2023 paper.
 - Maharjan, A., **Dhungana, P.**, et al. [Livelihood trajectories in South Asia amid a changing climate and moving people](papers/phil-trans-livelihood-trajectories.md). *Philosophical Transactions of the Royal Society A* (theme issue, submitted September 2026).
 - Rao, N., **Dhungana, P.**, et al. [Who moves, who stays, who decides: household mobility configurations and gendered adaptive capacity in South Asia](papers/phil-trans-who-moves-who-stays.md). *Philosophical Transactions of the Royal Society A* (theme issue, submitted September 2026).
 - Silva, L. M., Vaivada, T., Fabrizio, C., Jiang, L., Holmes, K., **Dhungana, P.**, Sparling, T., Wu, R., Bhutta, Z., and Osendarp, S. [Multi-sectoral interventions with benefits for climate change and nutrition: a systematic review of the evidence](papers/climate-nutrition-systematic-review.md). *Advances in Nutrition*.
 - **Dhungana, P.** and Sharma, K. [Vocational Training and Women's Work in Nepal](papers/vocational-training-womens-work-nepal.md). *Journal of Development Perspectives*.
 - Nepal, A. K., **Dhungana, P.**, Newa, M., and Nepal, M. [Beyond Remittances: Examining the Economic Agency of Returned Migrants](papers/beyond-remittances-returned-migrants.md). *World Development*.
 
-**Working papers**
+**Working paper**
 - **Dhungana, P.** [Impact of Climate Change on Human Migration: Evidence from Nepal](papers/climate-migration-nepal.md).
-- **Dhungana, P.** [Nexus between Climate Change and Inequality in Nepal: Evidence from Long-Run Temperature Deviations](papers/climate-inequality-nepal.md). Full-length version of the 2023 paper, submitted to the *Journal of Public and International Affairs* (November 2026).
 
 **Work in progress with coauthors**
 - [Migration and agriculture in two mountain sites in Nepal](papers/work-in-progress.md#migration-and-agriculture-in-two-mountain-sites-in-nepal), with Shreeya Manandhar, Sabarnee Tuladhar and ICIMOD colleagues. Manuscript in revision.
