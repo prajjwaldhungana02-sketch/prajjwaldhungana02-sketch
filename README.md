@@ -32,6 +32,8 @@ Each paper has its own page in [`papers/`](papers/) with the full citation, stat
 - **Dhungana, P.** (2023). [Municipal Solid Waste Management and Climate Change: Evidence from Nepal](papers/solid-waste-climate-nepal.md). *Issues in Political Economy* 32(1). [Article](https://www.elon.edu/u/academics/business/ipe/about-the-journal/journal-issues/volume-32-issue-1/volume-32-issue-1-paper-3/)
 
 **Under review**
+- Maharjan, A., **Dhungana, P.**, et al. [Livelihood trajectories in South Asia amid a changing climate and moving people](papers/phil-trans-livelihood-trajectories.md). *Philosophical Transactions of the Royal Society A* (theme issue, submitted September 2026).
+- Rao, N., **Dhungana, P.**, et al. [Who moves, who stays, who decides: household mobility configurations and gendered adaptive capacity in South Asia](papers/phil-trans-who-moves-who-stays.md). *Philosophical Transactions of the Royal Society A* (theme issue, submitted September 2026).
 - Silva, L. M., Vaivada, T., Fabrizio, C., Jiang, L., Holmes, K., **Dhungana, P.**, Sparling, T., Wu, R., Bhutta, Z., and Osendarp, S. [Multi-sectoral interventions with benefits for climate change and nutrition: a systematic review of the evidence](papers/climate-nutrition-systematic-review.md). *Advances in Nutrition*.
 - **Dhungana, P.** and Sharma, K. [Vocational Training and Women's Work in Nepal](papers/vocational-training-womens-work-nepal.md). *Journal of Development Perspectives*.
 - Nepal, A. K., **Dhungana, P.**, Newa, M., and Nepal, M. [Beyond Remittances: Examining the Economic Agency of Returned Migrants](papers/beyond-remittances-returned-migrants.md). *World Development*.

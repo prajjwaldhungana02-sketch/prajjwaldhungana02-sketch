@@ -5,6 +5,8 @@
 | Nexus Between Climate Change and Inequality: Evidence from Nepal | Published, *Atlantic Economic Journal* (2023) | [page](climate-inequality-nepal.md) |
 | Municipal Solid Waste Management and Climate Change: Evidence from Nepal | Published, *Issues in Political Economy* (2023) | [page](solid-waste-climate-nepal.md) |
 | Multi-sectoral interventions with benefits for climate change and nutrition: a systematic review of the evidence | Under review, *Advances in Nutrition* | [page](climate-nutrition-systematic-review.md) |
+| Livelihood trajectories in South Asia amid a changing climate and moving people | Under review, *Philosophical Transactions of the Royal Society A* | [page](phil-trans-livelihood-trajectories.md) |
+| Who moves, who stays, who decides: household mobility configurations and gendered adaptive capacity in South Asia | Under review, *Philosophical Transactions of the Royal Society A* | [page](phil-trans-who-moves-who-stays.md) |
 | Vocational Training and Women's Work in Nepal | Under review, *Journal of Development Perspectives* | [page](vocational-training-womens-work-nepal.md) |
 | Beyond Remittances: Examining the Economic Agency of Returned Migrants | Under review, *World Development* | [page](beyond-remittances-returned-migrants.md) |
 | Impact of Climate Change on Human Migration: Evidence from Nepal | Working paper | [page](climate-migration-nepal.md) |
