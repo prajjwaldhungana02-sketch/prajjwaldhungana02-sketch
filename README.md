@@ -4,7 +4,7 @@ Development economist from Nepal. MPA candidate at **Princeton SPIA** (Field IV,
 
 I study **how development institutions learn from their own evidence**. My current project uses World Bank project documents, administrative data and large language models to test whether lessons from completed projects shape the design of new ones. My earlier work applies econometric and systematic review methods to climate, migration and nutrition in South Asia.
 
-[LinkedIn](https://www.linkedin.com/in/pradhu99/) · [REAR Econ](https://rearglobal.com.np/) · [Princeton profile](https://jrc.princeton.edu/people/dhungana) · [Personal site](https://sites.google.com/view/prajjwaldhungana123/home)
+[LinkedIn](https://www.linkedin.com/in/pradhu99/) · [REAR Econ](https://rearglobal.com.np/) · [Princeton profile](https://jrc.princeton.edu/people/dhungana) · [Personal site](https://sites.google.com/view/prajjwaldhungana/home)
 
 ---
 
